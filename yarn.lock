@@ -1659,17 +1659,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@vivliostyle/cli@npm:9.7.1":
-  version: 9.7.1
-  resolution: "@vivliostyle/cli@npm:9.7.1"
+"@vivliostyle/cli@npm:9.8.2":
+  version: 9.8.2
+  resolution: "@vivliostyle/cli@npm:9.8.2"
   dependencies:
     "@babel/code-frame": "npm:7.26.2"
     "@humanwhocodes/momoa": "npm:3.3.8"
     "@napi-rs/canvas": "npm:0.1.69"
     "@npmcli/arborist": "npm:8.0.0"
     "@vivliostyle/jsdom": "npm:25.0.1-vivliostyle-cli.1"
-    "@vivliostyle/vfm": "npm:2.3.0"
-    "@vivliostyle/viewer": "npm:2.35.0"
+    "@vivliostyle/vfm": "npm:2.4.0"
+    "@vivliostyle/viewer": "npm:2.36.2"
     ajv: "npm:8.17.1"
     ajv-formats: "npm:3.0.1"
     archiver: "npm:7.0.1"
@@ -1691,14 +1691,14 @@ __metadata:
     npm-package-arg: "npm:12.0.2"
     pdf-lib: "npm:1.17.1"
     picomatch: "npm:4.0.2"
-    playwright-core: "npm:1.55.0"
+    playwright-core: "npm:1.56.1"
     press-ready: "npm:4.0.3"
     resolve-pkg: "npm:2.0.0"
     semver: "npm:7.7.1"
     sirv: "npm:3.0.1"
     terminal-link: "npm:4.0.0"
     tinyglobby: "npm:0.2.13"
-    tmp: "npm:0.2.3"
+    tmp: "npm:0.2.4"
     upath: "npm:2.0.1"
     uuid: "npm:11.1.0"
     valibot: "npm:1.0.0"
@@ -1713,16 +1713,16 @@ __metadata:
   bin:
     vivliostyle: dist/cli.js
     vs: dist/cli.js
-  checksum: 10c0/15c53086742ae14e5426a327f001165f469d886812405ffcab7bd118f6f4bf99ee7d2cf723c759f45dcdbb09028b4d71b4f431234837df452ec9cc4f1ff0bdd9
+  checksum: 10c0/aed3a9dcf143180ddac4ea91752cbbf8d5b4688be543c40379f39e909d069dc954befa4c12c71abbafe64216f54c20554918cfee6209b56757b065fdd1b68e9e
   languageName: node
   linkType: hard
 
-"@vivliostyle/core@npm:^2.35.0":
-  version: 2.35.0
-  resolution: "@vivliostyle/core@npm:2.35.0"
+"@vivliostyle/core@npm:^2.36.2":
+  version: 2.36.3
+  resolution: "@vivliostyle/core@npm:2.36.3"
   dependencies:
     fast-diff: "npm:^1.2.0"
-  checksum: 10c0/5683f77c531a85fa7455a43c3fe98ee377e6d9bfe5cf880ce8e7777376d790c5fa06065fa10d59939413e95d39ce9b7286ffdae97cfaec6adbeb177e48231a5b
+  checksum: 10c0/83790fff940283a9770304ab66a2555dd5ca1b9825c95ec9051cde4c8dd7f69374c38e317ebcb8f91c1804a6f3da685c3f44e6722e815f0e30bf77d5d06c5f01
   languageName: node
   linkType: hard
 
@@ -1760,9 +1760,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@vivliostyle/vfm@npm:2.3.0":
-  version: 2.3.0
-  resolution: "@vivliostyle/vfm@npm:2.3.0"
+"@vivliostyle/vfm@npm:2.4.0":
+  version: 2.4.0
+  resolution: "@vivliostyle/vfm@npm:2.4.0"
   dependencies:
     debug: "npm:^4.4.3"
     doctype: "npm:^3.0.1"
@@ -1799,18 +1799,18 @@ __metadata:
     unist-util-visit-parents: "npm:^5.1.3"
   bin:
     vfm: lib/cli.js
-  checksum: 10c0/d98375f76ae0ba9753c7933bc919a23f56321d1b1d63334ccd3be737108916e55ea87cdf82deec009ca3ab04f6fd5eb6c3f86cea3c95a979a797fd7bac82d7bd
+  checksum: 10c0/a1a367f235ae1ec0db7876a582fa9bf998be47d46e21a65d9b8561bed1689e543fc002fef713ede681b57425dec0ac64d14b286906b2052aa7a2343a8d3bed94
   languageName: node
   linkType: hard
 
-"@vivliostyle/viewer@npm:2.35.0":
-  version: 2.35.0
-  resolution: "@vivliostyle/viewer@npm:2.35.0"
+"@vivliostyle/viewer@npm:2.36.2":
+  version: 2.36.2
+  resolution: "@vivliostyle/viewer@npm:2.36.2"
   dependencies:
-    "@vivliostyle/core": "npm:^2.35.0"
+    "@vivliostyle/core": "npm:^2.36.2"
     i18next-ko: "npm:^3.0.1"
     knockout: "npm:^3.5.0"
-  checksum: 10c0/8548ef6e1b44196136eadaaa512730a9813a4b77cb16a135f5f165cc68ed8834c7c526d1869376cbda97cf2af60b72ae2741111492cd4db0d9f636ec2824bcf9
+  checksum: 10c0/ca3004a57e7759161e507a8845bb31f8aaaf31172b490e079479b8f623384fcf2fa81ed48acc4596933d29fc72b79208bd7db3be29fc649ba4890d2a4ec45f49
   languageName: node
   linkType: hard
 
@@ -2630,7 +2630,7 @@ __metadata:
   dependencies:
     "@biomejs/biome": "npm:2.2.4"
     "@textlint-ja/textlint-rule-preset-ai-writing": "npm:^1.6.1"
-    "@vivliostyle/cli": "npm:9.7.1"
+    "@vivliostyle/cli": "npm:9.8.2"
     npm-run-all2: "npm:^8.0.4"
     pdf-lib: "npm:^1.17.1"
     textlint: "npm:^15.2.2"
@@ -6323,12 +6323,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"playwright-core@npm:1.55.0":
-  version: 1.55.0
-  resolution: "playwright-core@npm:1.55.0"
+"playwright-core@npm:1.56.1":
+  version: 1.56.1
+  resolution: "playwright-core@npm:1.56.1"
   bin:
     playwright-core: cli.js
-  checksum: 10c0/c39d6aa30e7a4e73965942ca5e13405ae05c9cb49f755a35f04248c864c0b24cf662d9767f1797b3ec48d1cf4e54774dce4a19c16534bd5cfd2aa3da81c9dc3a
+  checksum: 10c0/ffd40142b99c68678b387445d5b42f1fee4ab0b65d983058c37f342e5629f9cdbdac0506ea80a0dfd41a8f9f13345bad54e9a8c35826ef66dc765f4eb3db8da7
   languageName: node
   linkType: hard
 
@@ -8372,10 +8372,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tmp@npm:0.2.3":
-  version: 0.2.3
-  resolution: "tmp@npm:0.2.3"
-  checksum: 10c0/3e809d9c2f46817475b452725c2aaa5d11985cf18d32a7a970ff25b568438e2c076c2e8609224feef3b7923fa9749b74428e3e634f6b8e520c534eef2fd24125
+"tmp@npm:0.2.4":
+  version: 0.2.4
+  resolution: "tmp@npm:0.2.4"
+  checksum: 10c0/ac4a7538a9ddb89ead6f4ee019bc23c28ce31549a0bd0ba499a64f81e0804b1e9a3a758622b33807a1f9644dbde9a0205637985f9450abdba1d5062704f98782
   languageName: node
   linkType: hard
 
